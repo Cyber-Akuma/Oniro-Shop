@@ -1,0 +1,115 @@
+/* =========================================
+   Fondo y tipografía
+========================================= */
+body {
+    background-color: #1a1a1a; /* fondo oscuro elegante */
+    color: #f0f0f0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Encabezado */
+h1 {
+    color: #f8f4e3;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* =========================================
+   Botones estilo lujo
+========================================= */
+.btn-lujo, .btn-crear {
+    background: linear-gradient(135deg, #bfa06a, #8c6d3f);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.btn-lujo:hover, .btn-crear:hover {
+    background: linear-gradient(135deg, #d1b375, #a37a4b);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   Tarjetas de producto
+========================================= */
+.card-lujo {
+    background-color: #2a2a2a;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-lujo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.8);
+}
+
+.card-lujo img {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Texto de las tarjetas */
+.card-lujo .card-title {
+    color: #f8f4e3;
+    font-weight: bold;
+}
+
+.card-lujo .card-text {
+    color: #ccc;
+}
+
+/* Precio destacado */
+.card-lujo .precio {
+    color: #d4af37; /* dorado */
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Badges de stock */
+.badge-primary {
+    background-color: #8c6d3f;
+    color: #fff;
+}
+
+.badge-danger {
+    background-color: #b22222;
+}
+
+/* Botones de acción dentro de la tarjeta */
+.card-lujo .d-grid button {
+    border-radius: 8px;
+}
+
+/* =========================================
+   Modal oscuro
+========================================= */
+.modal-content {
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+    border-radius: 15px;
+}
+
+.modal-header, .modal-footer {
+    border-color: rgba(255,255,255,0.1);
+}
+
+/* Inputs y textarea del modal */
+.modal-content input, 
+.modal-content textarea {
+    background-color: #1f1f1f;
+    border: 1px solid #555;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.modal-content input:focus,
+.modal-content textarea:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 5px #d4af37;
+    outline: none;
+}
